@@ -1,0 +1,119 @@
+@import url('https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400..700;1,400..700&display=swap');
+
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  font-family:"Arimo", sans-serif;
+}
+
+
+
+.center-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #ffffff;
+
+  
+}
+
+
+.container {
+  position: relative;
+  background-color: rgb(255, 255, 255);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  border-radius: 12px;
+  height: auto;
+  width: 650px;
+  padding: 32px;
+}
+
+.paragraph {
+  color: #6B7280;
+  margin-top: 12px;
+}
+
+h2 {
+  font-size: 28px;
+}
+
+.h3 {
+  margin-top: 30px;
+  margin-bottom: 12px;
+  font-size: 16px;
+
+}
+
+
+.button {
+  background-color: #EEF2F7ff;
+  color: #364153;
+  border: none;
+  font-size: 12px;
+  padding: 10px 15px 10px 15px;
+  margin: 5px;
+  border-radius: 25px 25px 25px 25px;
+
+  /* transition: background-color 0.3s ease; */
+}
+.button:hover{
+  opacity: 70%;
+}
+.button:active{
+  opacity: 40%;
+}
+.button.selected {
+  background-color: #10B981; /* green when active */
+  color: white;
+}
+
+
+
+.skip-btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 12px;
+}
+
+.skip-btn:active {
+  opacity: 40%;
+}
+.continue{
+ display: flex;
+  justify-content: center;
+}
+
+.continue-btn {
+ 
+  align-items: center;
+  background: #10B981;
+  color: white;
+  border: none;
+  border-radius: 25px 25px 25px 25px;
+  padding: 10px;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  font-size: 14px;
+  width: 574px;
+}
+
+.continue-btn:hover {
+  opacity: 70%;
+}
+
+.continue-btn:active {
+  opacity: 30%;
+}
+
+
+.x{
+  position: absolute;
+  top:15px;
+  right: 20px;
+
+}
